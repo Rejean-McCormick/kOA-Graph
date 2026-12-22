@@ -13,6 +13,7 @@
 .rail > a.brand { display:none; }
 .rail { padding-top:18px; }
 </style><link rel="stylesheet" href="assets/facet/graph-facet.css">
+<link rel="stylesheet" href="assets/audit-display.css?v=20261222-1">
 <script defer src="assets/facet/theme.js"></script>
 <link rel="icon" type="image/svg+xml" href="assets/koa-mark.svg">
 </head>
@@ -31,7 +32,8 @@
     </header>
     <main>
       <section class="validation-first section" data-workspace="validations" id="validations" aria-label="Validations vérifiables par application">
-        <div class="heading"><div><div class="eyebrow">VALIDATIONS · PREUVES DATÉES</div><h1 class="validation-title">Fonctions, technologies <em>et preuves.</em></h1><p>Une fiche technique lisible : ce que le système permet de faire, comment il est construit, les tests définis et les validations réellement démontrées. Les contrôles vérifiés affichent simplement « ✓ Validé » et donnent accès à leur preuve.</p></div><div class="validation-live" id="validation-source">Connexion au registre local…</div></div>
+        <div id="audit-display" data-no-translate aria-label="Audit public / Public audit"><p>Chargement du dernier audit publié…</p></div>
+        <div class="heading" id="validation-dossiers"><div><div class="eyebrow">VALIDATIONS · PREUVES DATÉES</div><h1 class="validation-title">Fonctions, technologies <em>et preuves.</em></h1><p>Une fiche technique lisible : ce que le système permet de faire, comment il est construit, les tests définis et les validations réellement démontrées. Les contrôles vérifiés affichent simplement « ✓ Validé » et donnent accès à leur preuve.</p></div><div class="validation-live" id="validation-source">Connexion au registre local…</div></div>
         <div class="validation-metrics" id="validation-metrics" aria-live="polite"></div>
         <p class="workspace-next" id="validation-next">Parcours : sélectionner une application → voir ses fonctions → découvrir les technologies et tests → consulter les preuves. Pour ses métriques et son architecture, <a href="#apps">ouvrir la fiche d’application</a>.</p>
         <div class="validation-toolbar"><label for="validation-search">Rechercher un système</label><input type="search" id="validation-search" placeholder="Konnaxion, Orgo, Daat…" autocomplete="off"><label for="validation-filter">Afficher</label><select id="validation-filter"><option value="all">Tous les systèmes</option><option value="verified">Avec pièce documentaire vérifiée</option><option value="reviewed">Avec pratique évaluée</option><option value="specs">Avec fiche technique issue d’un snapshot</option></select><span class="validation-legend"><b class="proof-tick">✓</b> Validé par les preuves <b class="proof-unknown">—</b> À vérifier</span></div>
@@ -137,6 +139,6 @@ if (location.hostname.toLowerCase().endsWith('.github.io')) {
   },{once:true});
 }
 </script>
-<script>if(!location.hash){history.replaceState(null,'',location.pathname+location.search+'#cartographie');}</script>
-<script defer src="assets/koa-connections-bridge.js"></script><script defer src="assets/i18n.js"></script><script defer src="assets/ksm-scenario-alignment.js"></script><script defer src="assets/atlas.js?v=20261212-central-observations-011"></script><script defer src="assets/focused-graph.js?v=20261102-vertical"></script><script>fetch('data/publication-current.json').then(r=>r.ok?r.json():null).then(x=>{if(x){document.getElementById('publication-stamp').textContent='UTC '+(x.deployed_at||x.published_at);}}).catch(()=>{});</script>
+<script>if(!location.hash){history.replaceState(null,'',location.pathname+location.search+'#validations');}</script>
+<script defer src="assets/koa-connections-bridge.js"></script><script defer src="assets/i18n.js"></script><script defer src="assets/audit-display.js?v=20261222-1"></script><script defer src="assets/ksm-scenario-alignment.js"></script><script defer src="assets/atlas.js?v=20261212-central-observations-011"></script><script defer src="assets/focused-graph.js?v=20261102-vertical"></script><script>fetch('data/publication-current.json').then(r=>r.ok?r.json():null).then(x=>{if(x){document.getElementById('publication-stamp').textContent='UTC '+(x.deployed_at||x.published_at);}}).catch(()=>{});</script>
 </body></html>
