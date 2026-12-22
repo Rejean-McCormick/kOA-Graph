@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr" data-koa-theme="dark"><head>
+<!-- kOA Graph Facet source adoption 0.9.4 -->
+<link rel="stylesheet" href="assets/facet/tokens.css">
+<link rel="stylesheet" href="assets/facet/facet-shared.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="kOA Graph — graphe des composants, qualification par preuve et Engineering Profiles.">
+<title>kOA Graph · Centre de pilotage</title><link rel="stylesheet" href="assets/facet-atlas.css?facet=094"><link rel="stylesheet" href="assets/facet-focused-graph.css?facet=094"><link rel="stylesheet" href="assets/facet-ksm-scenario-alignment.css?facet=094"><link rel="stylesheet" href="assets/facet-graph-home.css?facet=094"><style>
+.koa-public-docs-notice{margin:0 0 20px;padding:12px 16px;border:1px solid var(--koa-control-line);border-radius:12px;background:var(--koa-surface);color:var(--koa-text);line-height:1.6}
+.koa-public-docs-notice a{color:var(--koa-focus);text-decoration:underline}
+
+/* Sidebar cleanup — keep a single green logo in the header. */
+.rail > a.brand { display:none; }
+.rail { padding-top:18px; }
+</style><link rel="stylesheet" href="assets/facet/graph-facet.css">
+<script defer src="assets/facet/theme.js"></script>
+<link rel="icon" type="image/svg+xml" href="assets/koa-mark.svg">
+</head>
+<body class="koa-facet">
+<div class="layout">
+  <nav class="rail" aria-label="Navigation principale">
+<a class="workspace-nav active" href="#validations" data-nav="validations" aria-current="page"><span aria-hidden="true">✓</span> Validations</a>
+    <a class="workspace-nav" href="#apps" data-nav="applications"><span aria-hidden="true">▦</span> Applications</a>
+    <a class="workspace-nav" href="connections.html" data-koa-connections-link><span aria-hidden="true">&#8596;</span> Connexions</a>
+    <a class="workspace-nav" href="#historique-campagnes" data-nav="campagnes"><span aria-hidden="true">◷</span> Campagnes</a>
+  </nav>
+  <div class="content">
+    <header class="topbar" id="accueil">
+      <div class="brandline"><a href="connections.html" target="_blank" rel="noopener noreferrer" aria-label="Connexions" title="Connexions"><img alt="" src="assets/koa-mark.svg"></a><div><strong>kOA Digital Ecosystem</strong><small>Centre de pilotage · Preuves, systèmes et campagnes</small></div></div>
+      <div class="topactions"><nav class="koa-bridge-toplinks" aria-label="Cross-site navigation" data-no-translate><a href="connections.html" data-koa-connections-link><span class="fr">Connexions</span><span class="en">Connections</span></a><a href="https://initkoa.org/initiative" target="_blank" rel="noopener noreferrer"><span class="fr">The kOA Initiative ↗</span><span class="en">The kOA Initiative ↗</span></a></nav><a class="small-button" href="publications/index.html">Publications / Releases</a><a class="small-button" href="validations.html">Qualifications / Test results</a><span id="publication-stamp" style="font-size:11px;color:var(--koa-muted)"></span><div class="lang-switch" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true" title="Français">FR</button><button type="button" data-lang="en" aria-pressed="false" title="English">EN</button></div><span class="indicator"></span><span id="load-status">Chargement de l’inventaire</span><button class="small-button" id="refresh" type="button">↻ Actualiser</button></div>
+    </header>
+    <main>
+      <section class="validation-first section" data-workspace="validations" id="validations" aria-label="Validations vérifiables par application">
+        <div class="heading"><div><div class="eyebrow">VALIDATIONS · PREUVES DATÉES</div><h1 class="validation-title">Fonctions, technologies <em>et preuves.</em></h1><p>Une fiche technique lisible : ce que le système permet de faire, comment il est construit, les tests définis et les validations réellement démontrées. Les contrôles vérifiés affichent simplement « ✓ Validé » et donnent accès à leur preuve.</p></div><div class="validation-live" id="validation-source">Connexion au registre local…</div></div>
+        <div class="validation-metrics" id="validation-metrics" aria-live="polite"></div>
+        <p class="workspace-next" id="validation-next">Parcours : sélectionner une application → voir ses fonctions → découvrir les technologies et tests → consulter les preuves. Pour ses métriques et son architecture, <a href="#apps">ouvrir la fiche d’application</a>.</p>
+        <div class="validation-toolbar"><label for="validation-search">Rechercher un système</label><input type="search" id="validation-search" placeholder="Konnaxion, Orgo, Daat…" autocomplete="off"><label for="validation-filter">Afficher</label><select id="validation-filter"><option value="all">Tous les systèmes</option><option value="verified">Avec pièce documentaire vérifiée</option><option value="reviewed">Avec pratique évaluée</option><option value="specs">Avec fiche technique issue d’un snapshot</option></select><span class="validation-legend"><b class="proof-tick">✓</b> Validé par les preuves <b class="proof-unknown">—</b> À vérifier</span></div>
+        <p class="validation-order">Les dossiers avec des preuves documentaires apparaissent d’abord. Filtre « Avec fiche technique » pour explorer les 47 snapshots documentés; cela ne classe pas les applications par qualité.</p>
+        <div class="validation-layout"><div class="validation-list" id="validation-list" aria-label="Les 49 applications et leurs validations"></div><div class="validation-detail" id="validation-detail" aria-live="polite"><p>Choisis une application pour voir les fonctionnalités, technologies, tests, sécurité, architecture et preuves.</p></div></div>
+        <p class="validation-ethics">Les pièces historiques vérifiées ne sont pas automatiquement liées au commit actuel. Les 53 pratiques de sécurité et les 33 pratiques d’architecture sont des <strong>critères d’examen</strong>, pas des contrôles passés automatiquement. Les résultats restent privés sur ton PC.</p>
+      </section>
+      <section class="intro" data-workspace="applications" hidden>
+        <div><div class="eyebrow">OBSERVATOIRE DES APPLICATIONS <span>·</span> VUE D’ENSEMBLE</div><h1>Explorer le graphe<br><em>de ton écosystème.</em></h1>
+          <p>Retrouve tes applications, consulte leurs profils d’ingénierie et suis les qualifications avec des preuves. Aucune pénalité pour la taille, les noms de fichiers ou les copies locales.</p>
+        </div>
+        <div class="date-card"><div class="date-caption">SOURCE ARCHITECTURALE</div><strong id="kristal-source-title">Kristal / kOA Ecosystem</strong><p id="kristal-source-note">Connexion au référentiel local en cours. Le site GitHub Pages utilise le graphe public intégré.</p><a href="#cartographie">Explorer le graphe ↓</a></div>
+      </section>
+      <section id="historique-campagnes" class="section" data-workspace="campagnes" hidden>
+        <div class="heading"><div><div class="eyebrow">REGISTRE PRIVÉ · DATES ET VERSIONS</div>
+        <h2>Campagnes de conformité figées.</h2>
+        <p>Chaque campagne conserve ses documents et ses décisions à une date donnée, indépendamment des évolutions GitHub.</p>
+        </div></div><p class="campaign-public-audit" data-no-translate><a class="small-button" href="audits/2026-12-22/index.html" id="aggregate-audit-20261222">Résultats publics de l’audit / Public audit results · 2026-12-22</a></p>
+        <a class="small-button" href="/local/campaigns" id="campaigns-local-link">Ouvrir l'historique, les preuves et les versions GitHub →</a>
+        <p class="campaign-review-link"><a class="small-button" href="/local/review" id="review-private-link" hidden>Consulter les 245 dossiers de preuves historiques →</a></p>
+        <div class="campaign-panel" id="latest-campaign" aria-live="polite"></div>
+        <p class="campaign-public-note" id="campaign-public-note" hidden>Le registre des campagnes est privé. Ouvre cet écran avec le lanceur Windows pour retrouver les archives et les décisions figées. Le graphe public et les profils restent consultables dans « Applications ».</p>
+      </section>
+      <section class="kpis" data-workspace="campagnes" aria-label="Indicateurs factuels" hidden>
+        <article class="kpi"><div class="kpi-label">Dépôts de référence</div><strong id="kpi-total">49</strong><div class="kpi-foot">Inventaire officiel kOA</div></article>
+        <article class="kpi"><div class="kpi-label">Engineering Profiles</div><strong id="kpi-profiles">—</strong><div class="kpi-progress"><span id="bar-profiles"></span></div><div class="kpi-foot" id="kpi-profiles-note">Mesures disponibles / 49</div><p><a href="engineering/c0-2026-12-18-v1.1/index.html">Collection C0 : 95 Engineering Profiles v1.1</a></p><p><a href="engineering/c0-2026-12-18/index.html">Archive C0 : profils v1.0</a></p></article>
+        <article class="kpi"><div class="kpi-label">Dépôts audités localement</div><strong id="kpi-audited">—</strong><div class="kpi-progress"><span id="bar-audited"></span></div><div class="kpi-foot">Couverture de l'audit, pas qualité</div></article>
+        <article class="kpi accent"><div class="kpi-label">Jalons étayés par preuve</div><strong id="kpi-qualification">—</strong><div class="kpi-foot" id="kpi-qualification-note">Conclusions locales et limitées à leur portée</div></article>
+      </section>
+      <section class="qual-summary section" data-workspace="campagnes" id="qualification" hidden>
+        <div class="heading"><div><div class="eyebrow">PROGRESSION PAR PREUVES</div><h2>Cinq jalons, cinq lectures distinctes.</h2></div><div class="hint" id="qual-mode">La qualification ne se déduit jamais d'un scan.</div></div>
+        <div id="stage-chart" class="stage-chart"></div>
+        <div class="footline"><span class="dot teal"></span> Étayé par preuve <span class="dot amber"></span> À documenter <span class="dot gray"></span> Non évalué / non applicable <span class="foot-explain">« À vérifier » ne signifie pas échec.</span></div>
+      </section>
+      <section class="section map-section" data-workspace="applications" id="cartographie" hidden>
+        <div class="graph-home-header" data-no-translate>
+          <div><span class="focus-eyebrow">kOA GRAPH · TABLE DES MATIÈRES INTERACTIVE / INTERACTIVE CONTENTS</span>
+          <h1 class="graph-home-title"><span class="graph-fr">Explore l’écosystème.</span><span class="graph-en">Explore the ecosystem.</span></h1>
+          <p class="graph-home-lede graph-fr">Cinq parcours pour comprendre comment tes applications coopèrent. Choisis un trajet, puis explore les composants, leurs contrats, leurs preuves et leurs documents.</p>
+          <p class="graph-home-lede graph-en">Five paths show how your applications work together. Choose a path, then explore its components, contracts, evidence and documentation.</p></div>
+          <div class="graph-home-shortcuts" role="navigation" aria-label="Accès rapide / Quick access">
+            <a href="#apps"><span class="graph-fr">Applications</span><span class="graph-en">Applications</span></a>
+            <a href="#validations"><span class="graph-fr">Validations</span><span class="graph-en">Evidence checks</span></a>
+            <a href="#historique-campagnes"><span class="graph-fr">Campagnes</span><span class="graph-en">Campaigns</span></a>
+            <a href="connections.html" data-koa-connections-link><span class="graph-fr">Connexions ↔</span><span class="graph-en">Connections ↔</span></a>
+            <a href="publications/index.html"><span class="graph-fr">Publications datées ↗</span><span class="graph-en">Frozen publications ↗</span></a>
+          </div>
+        </div>
+        <div class="focus-graph" id="focus-graph" data-no-translate>
+          <div class="focus-topline">
+            <div class="focus-heading"><span class="focus-eyebrow">kOA Graph · Parcours focalisés / Focused paths</span>
+              <h3 id="focus-title">Parcours des composants</h3>
+              <p id="focus-summary">Une ligne principale et ses circuits complémentaires, sans déplacer l’autorité des systèmes.</p>
+            </div>
+          </div>
+          <div id="focus-loading" class="focus-provenance" role="status" aria-live="polite">Chargement des parcours datés…</div>
+          <div id="focus-interactive" hidden>
+            <div id="focus-route-chooser" class="focus-route-chooser" role="group" aria-label="Choisir un parcours / Choose a path"></div>
+            <div class="focus-actions"><button type="button" id="focus-disclosure" aria-pressed="true">Masquer les branches</button>
+              <p>Chemin principal + circuits complémentaires / Main path + supporting circuits</p></div>
+            <div class="focus-explorer">
+              <div class="focus-timeline-column">
+                <div class="focus-scroll" role="region" aria-label="Parcours vertical / Vertical path">
+                  <div id="focus-board" class="focus-board"></div>
+                </div>
+                <div id="focus-legend" class="focus-legend" aria-label="État des relations / Relationship status"></div>
+              </div>
+              <aside id="focus-detail" class="focus-detail" aria-live="polite" aria-label="Détail du parcours / Path details"></aside>
+            </div>
+            <section id="ksm-alignment-catalog" class="ksma-catalog" data-no-translate aria-live="polite"></section>
+          </div>
+        </div>
+        <details class="focus-legacy"><summary>Autres vues du graphe : responsabilités, constellation, Kristal local / Other graph views</summary>
+        <div class="source-banner" id="kristal-banner" role="status">Référentiel Kristal : vérification locale en cours…</div><p class="kristal-catalog-note" id="kristal-catalog-note">Les statistiques du référentiel s’affichent ici lorsque Kristal est accessible localement.</p>
+        <div class="map-view-toggle" role="group" aria-label="Vue du graphe"><button type="button" id="view-contracts" class="map-view-button active" aria-pressed="true">Graphe des responsabilités · 12 systèmes</button><button type="button" id="view-all" class="map-view-button" aria-pressed="false">Constellation · applications</button><button type="button" id="view-kristal" class="map-view-button" aria-pressed="false">Kristal canonique · 49 dépôts</button></div>
+        <div class="map-scroller" id="map-scroller"><div id="ecosystem-map" class="ecosystem-map" role="group" aria-label="Graphe interactif des systèmes kOA"><svg id="map-lines" viewBox="0 0 1150 640" aria-hidden="true" preserveAspectRatio="none"></svg><div id="map-nodes" class="map-nodes"></div></div></div>
+        <div class="constellation" id="constellation" hidden aria-label="Constellation des 49 dépôts"></div>
+        <div class="kristal-constellation" id="kristal-constellation" hidden aria-label="Dépôts rapprochés avec le registre canonique Kristal"></div>
+        <div class="map-help">Le mode « Kristal canonique » lit les fichiers <code>knowledge-base/sources/</code> sur ton PC. Les liens explicites, les propositions et les dépôts sans association sont séparés; aucun de ces états ne constitue un verdict de qualité. Sélectionne un système pour ouvrir sa fiche et, lorsqu'il existe, son <strong>Engineering Profile</strong>. Le graphe montre les responsabilités; elle n'affirme pas une intégration en production.</div>
+        </details>
+      </section>
+      <section class="explorer section" data-workspace="applications" id="apps" hidden>
+        <div class="heading"><div><div class="eyebrow">PARCOURS PAR APPLICATION</div><h2>Les applications et leurs dossiers.</h2><p>Choisis une application : profil mesuré, jalons et relations Kristal restent dans sa fiche. <a href="#cartographie" id="show-map-link">Voir le graphe des responsabilités ↗</a></p></div><div class="results-label" id="result-count">49 applications</div></div>
+        <aside class="koa-public-docs-notice" id="koa-public-docs-notice" hidden>
+          <span class="fr">La <strong>documentation publique figée</strong> est accessible pour les dépôts de la dernière publication. <a href="publications/index.html">Parcourir les documents datés</a>. Les preuves détaillées restent privées. <a href="validations.html">Consulter les résultats de qualification publics</a>.</span>
+          <span class="en">The latest release includes <strong>frozen public documentation</strong>. <a href="publications/index.html">Browse dated documents</a>. Detailed evidence remains private. <a href="validations.html">View public qualification results</a>.</span>
+        </aside>
+        <div class="explorer-grid">
+          <div class="directory"><div class="search-wrap"><label for="search">Rechercher une application</label><input id="search" type="search" placeholder="Ex. Konnaxion, Orgo, Kristal…" autocomplete="off"></div><div class="filters" id="group-filters" role="group" aria-label="Filtrer les applications"></div><div class="repo-list" id="repo-list" aria-label="Liste des applications"></div></div>
+          <aside class="detail" id="detail" aria-live="polite"><div class="detail-placeholder">Sélectionne une application sur le graphe ou dans la liste pour afficher son dossier.</div></aside>
+        </div>
+      </section>
+      <section class="method-section" data-workspace="validations"><div class="method-icon">i</div><div><strong>Ce tableau de bord suit les preuves, pas les impressions.</strong><p>« Profil disponible » mesure une documentation d'ingénierie. « Audit réalisé » mesure la couverture des observations. Les preuves déjà vérifiées sont reconnues automatiquement, sans validation manuelle à répéter. Les rapports sont fondés sur des snapshots et ne démontrent pas à eux seuls la qualité, la sécurité ou la complétion fonctionnelle.</p><p>Les diagnostics automatiques restent consultables séparément : <a href="observations.html">ouvrir les observations techniques (vue secondaire)</a>.</p></div></section>
+    </main>
+    <footer><span>kOA Digital Ecosystem · Centre de pilotage</span><span>49 dépôts de référence · documentation complémentaire · 5 jalons indépendants</span></footer>
+  </div>
+</div>
+<script>
+if (location.hostname.toLowerCase().endsWith('.github.io')) {
+  document.addEventListener('DOMContentLoaded',()=>{
+    const notice=document.getElementById('koa-public-docs-notice');
+    if(notice)notice.hidden=false;
+  },{once:true});
+}
+</script>
+<script>if(!location.hash){history.replaceState(null,'',location.pathname+location.search+'#cartographie');}</script>
+<script defer src="assets/koa-connections-bridge.js"></script><script defer src="assets/i18n.js"></script><script defer src="assets/ksm-scenario-alignment.js"></script><script defer src="assets/atlas.js?v=20261212-central-observations-011"></script><script defer src="assets/focused-graph.js?v=20261102-vertical"></script><script>fetch('data/publication-current.json').then(r=>r.ok?r.json():null).then(x=>{if(x){document.getElementById('publication-stamp').textContent='UTC '+(x.deployed_at||x.published_at);}}).catch(()=>{});</script>
+</body></html>

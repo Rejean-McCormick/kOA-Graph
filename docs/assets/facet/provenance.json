@@ -1,0 +1,12 @@
+{
+  "design": "Facet",
+  "selectedVisualVersion": "0.8.0",
+  "integrationVersion": "0.9.4",
+  "source": "znapshot_kOA-UI_Design-Definition_12221048.zip",
+  "authority": "registry/appearance.json",
+  "assets": {
+    "tokens.css": "f9fc93167353df44a577c1a85aff58947da1d94254c071f3e60b6adabb8fef92",
+    "facet-shared.css": "d79ef206649bb8189196d63e6d758b83bfe9f07e2db7eeedab62293c4620cde5"
+  },
+  "status": "source-adoption-candidate; not a design-registry or companion-mapping change"
+}

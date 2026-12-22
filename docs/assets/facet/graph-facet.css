@@ -1,0 +1,162 @@
+/* kOA Graph host composition. Uses canonical Facet roles, no local palette. */
+html[data-koa-theme] {
+  background: var(--koa-canvas);
+  color: var(--koa-text);
+  scroll-padding-top: var(--koa-space4);
+}
+body.koa-facet, body {
+  font-family: var(--koa-font-ui);
+  font-size: var(--koa-facet-body);
+  line-height: var(--koa-facet-measure);
+  background: var(--koa-canvas);
+  color: var(--koa-text);
+}
+body a { color: var(--koa-focus); }
+body :is(a, button, input, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--koa-focus);
+  outline-offset: 3px;
+}
+body :is(h1,h2,h3) { color:var(--koa-text);font-weight:650;letter-spacing:-.03em;line-height:1.2; }
+body h1, .graph-home-title {font-size:var(--koa-facet-display)!important;}
+body h2 {font-size:var(--koa-facet-title);}
+body h3 {font-size:var(--koa-facet-section);}
+body :is(.eyebrow,.focus-eyebrow,.kpi-label,.graph-home-lede,.focus-provenance) {
+  color:var(--koa-muted);font-size:var(--koa-facet-meta);letter-spacing:0;
+}
+body :is(.eyebrow,.focus-eyebrow){text-transform:none;font-weight:600;}
+body .layout {min-width:0;}
+body .rail {
+  background:var(--koa-surface);
+  border-color:var(--koa-line);
+  padding:var(--koa-space5) var(--koa-space3);
+  gap:var(--koa-space2);
+}
+body .rail a.workspace-nav {
+  border:1px solid transparent;
+  color:var(--koa-muted);
+  min-height:var(--koa-target-size);
+  border-radius:var(--koa-facet-control-radius);
+  font-size:.9375rem;
+  font-weight:600;
+  gap:var(--koa-space3);
+  box-shadow:none;
+}
+body .rail a.workspace-nav > span:first-child {
+  width:1.25rem; flex:none; text-align:center;font-size:1.125rem;
+}
+body .rail a.workspace-nav:hover {
+  background:var(--koa-raised);color:var(--koa-text);
+}
+body .rail a.workspace-nav.active, body .rail a.workspace-nav[aria-current="page"]{
+  background:var(--koa-selection);
+  color:var(--koa-text);
+  border-color:var(--koa-control-line);
+  box-shadow:inset 3px 0 var(--koa-brand-primary);
+}
+body .topbar {
+  background:var(--koa-surface);
+  border-color:var(--koa-line);
+  min-height:76px;height:auto;
+  padding-block:var(--koa-space3);
+  flex-wrap:wrap;
+  gap:var(--koa-space4);
+}
+body .topactions {flex-wrap:wrap;gap:var(--koa-space2);color:var(--koa-muted);font-size:var(--koa-facet-meta);}
+body .brandline strong {font-size:1.0625rem;font-weight:650;}
+body .brandline small {font-size:.8125rem;color:var(--koa-muted);}
+body .brandline img,body .topbar-logo {background:var(--koa-brand-on-primary);border-radius:var(--koa-facet-control-radius);}
+body .indicator{background:var(--koa-status-success);}
+body :is(.small-button,.graph-home-shortcuts a,.focus-route-button,.focus-actions button,.focus-context-link,.map-view-button,.facet-theme-button) {
+  border-radius:var(--koa-facet-control-radius);
+  border:1px solid var(--koa-control-line);
+  color:var(--koa-text);
+  background:var(--koa-surface);
+  min-height:var(--koa-target-size);
+  box-shadow:none;
+  font-family:var(--koa-font-ui);
+  font-size:.875rem;
+}
+body :is(.small-button,.graph-home-shortcuts a,.focus-actions button,.focus-context-link,.map-view-button,.facet-theme-button):hover {
+  color:var(--koa-text);background:var(--koa-raised);border-color:var(--koa-control-line);
+}
+body :is(.facet-theme-button,.small-button){padding:var(--koa-space2) var(--koa-space3);}
+body .facet-theme-button {display:inline-flex;align-items:center;gap:var(--koa-space2);cursor:pointer;white-space:nowrap;}
+body :is(input:not([type="checkbox"]):not([type="radio"]),select) {
+  background:var(--koa-surface);color:var(--koa-text);border-color:var(--koa-control-line);
+  border-radius:var(--koa-facet-control-radius);min-height:var(--koa-target-size);
+}
+body input::placeholder {color:var(--koa-muted);}
+body :is(.focus-provenance,.focus-detail,.graph-home-header,.focus-scroll,.focus-branch,.focus-spine-node) {
+  background:var(--koa-surface);border-color:var(--koa-line);color:var(--koa-text);
+  box-shadow:none;
+}
+body .graph-home-header {background:transparent;}
+body #focus-graph .focus-scroll {background:var(--koa-canvas);border-color:var(--koa-line);}
+body #focus-graph .focus-route-button {
+  background:var(--koa-surface);border-color:var(--koa-line);
+  color:var(--koa-text);border-radius:var(--koa-facet-radius);box-shadow:none;
+  min-height:110px;
+}
+body #focus-graph .focus-route-button.active,body #focus-graph .focus-route-button:hover {
+  background:var(--koa-selection);border-color:var(--koa-control-line);
+  color:var(--koa-text);box-shadow:inset 3px 0 var(--koa-brand-primary);
+}
+body #focus-graph .focus-spine-node {
+  min-height:104px;padding:var(--koa-space4);
+  border:1px solid var(--koa-control-line);border-radius:var(--koa-facet-radius);
+  background:var(--koa-surface);box-shadow:var(--koa-facet-shadow);
+}
+body #focus-graph .focus-spine-node[aria-pressed="true"],body #focus-graph .focus-branch[aria-pressed="true"] {
+  background:var(--koa-selection);border-color:var(--koa-focus);box-shadow:inset 3px 0 var(--koa-brand-primary);
+}
+body #focus-graph :is(.focus-route-button strong,.focus-spine-node strong,.focus-branch strong,.focus-detail-step strong) {
+  color:var(--koa-text);font-size:.9375rem;font-weight:650;
+}
+body #focus-graph :is(.focus-route-button small,.focus-spine-node small,.focus-branch small,.focus-detail-step small,.focus-flow-link small,.focus-route-number,.focus-spine-index) {
+  color:var(--koa-muted);font-size:.8125rem;line-height:1.45;
+}
+body #focus-graph .focus-route-button small{-webkit-line-clamp:unset;overflow:visible;display:block;}
+body #focus-graph .focus-flow-label{font-size:.8125rem;line-height:1.4;color:var(--koa-text);}
+body #focus-graph .focus-flow-link{color:var(--koa-focus);}
+body #focus-graph .focus-down{color:var(--koa-focus);}
+body #focus-graph .focus-branch{border-color:var(--koa-control-line);border-radius:var(--koa-radius-panel);}
+body #focus-graph .focus-detail{border-radius:var(--koa-facet-radius);background:var(--koa-surface);border:1px solid var(--koa-line);box-shadow:var(--koa-facet-shadow);}
+body #focus-graph :is(.focus-detail h4,.focus-detail p,.focus-detail .focus-caution,.focus-detail code) {color:var(--koa-muted);font-size:.875rem;line-height:1.5;}
+body #focus-graph .focus-detail h3{font-size:var(--koa-facet-section);}
+body #focus-graph .focus-detail-step{background:var(--koa-raised);border-color:var(--koa-control-line);}
+body #focus-graph .focus-status{font-size:.75rem!important;line-height:1.4!important;white-space:normal;}
+body .focus-status,body .focus-status.focus-documented,body .focus-status.focus-documentated,body .focus-status.focus-optional {
+  background:var(--koa-raised);border-color:var(--koa-control-line);color:var(--koa-text);
+}
+body .focus-status.focus-qualified_local{background:color-mix(in srgb,var(--koa-status-success) 11%,var(--koa-surface));color:var(--koa-status-success);border-color:var(--koa-status-success);}
+body .focus-status.focus-implemented_owner{background:color-mix(in srgb,var(--koa-status-info) 11%,var(--koa-surface));color:var(--koa-status-info);border-color:var(--koa-status-info);}
+body .focus-status.focus-candidate{background:color-mix(in srgb,var(--koa-status-warning) 11%,var(--koa-surface));color:var(--koa-status-warning);border-color:var(--koa-status-warning);}
+body .focus-scroll,body .focus-detail {scrollbar-color:var(--koa-control-line) var(--koa-surface);}
+body :is(.focus-legacy, .section, .graph-home-header) {border-color:var(--koa-line);}
+body :is(.kpi,.repo-card,.validation-detail,.validation-list,.profile-card,.date-card,.detail-panel,.publication-viewer,.connection-card,.panel,.card,.metric) {
+  border-color:var(--koa-line);border-radius:var(--koa-facet-radius);box-shadow:var(--koa-facet-shadow);
+}
+body :is(.kpi,.repo-card,.validation-detail,.validation-list,.profile-card,.date-card,.detail-panel,.connection-card,.panel,.card) {background-color:var(--koa-surface);background-image:none;}
+body .primary-link {background:var(--koa-brand-primary);color:var(--koa-brand-on-primary);border-color:var(--koa-brand-primary);}
+body .primary-link:hover {background:var(--koa-brand-hover);color:var(--koa-brand-on-primary);}
+body code {font-family:var(--koa-font-mono);}
+body .koa-public-docs-notice {background:var(--koa-selection);color:var(--koa-text);border:1px solid var(--koa-line);}
+body .koa-public-docs-notice a {color:var(--koa-focus);}
+@media(max-width:800px){
+  body .rail{width:100%;padding:var(--koa-space2);overflow-x:auto;gap:var(--koa-space1);}
+  body .rail a.workspace-nav{min-width:max-content;min-height:44px;padding:var(--koa-space2);font-size:.8125rem;gap:var(--koa-space1);}
+  body .rail a.workspace-nav > span:first-child {width:1rem;font-size:1rem;}
+  body .topbar{gap:var(--koa-space2);}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body *{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+
+/* Logo - seamless Facet integration */
+body .brandline img,
+body .topbar-logo {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    object-fit: contain;
+}

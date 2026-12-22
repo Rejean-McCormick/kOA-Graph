@@ -1,0 +1,219 @@
+{
+  "format": "koa.audit.public-aggregate.v1",
+  "date": "2026-12-22",
+  "authority": "OBSERVATIONS_ONLY_NOT_CERTIFICATION",
+  "scope": {
+    "repositories": 9,
+    "captured_files_each": 6601,
+    "excluded_file_entries_after": 14051,
+    "declared_scope_equal": true,
+    "rules_equal": true,
+    "file_count_equal": true,
+    "capture_atomic": false
+  },
+  "observations": {
+    "before": 5352,
+    "after": 5276,
+    "counts_are_not_unique_vulnerabilities": true
+  },
+  "tools": [
+    {
+      "tool": "native",
+      "observations_before": 605,
+      "observations_after": 605
+    },
+    {
+      "tool": "gitleaks",
+      "observations_before": 593,
+      "observations_after": 593
+    },
+    {
+      "tool": "ruff",
+      "observations_before": 3998,
+      "observations_after": 3994
+    },
+    {
+      "tool": "semgrep",
+      "observations_before": 39,
+      "observations_after": 38
+    },
+    {
+      "tool": "trivy",
+      "observations_before": 38,
+      "observations_after": 3
+    },
+    {
+      "tool": "grype",
+      "observations_before": 39,
+      "observations_after": 3
+    },
+    {
+      "tool": "dependency-cruiser",
+      "observations_before": 40,
+      "observations_after": 40
+    }
+  ],
+  "dependency_alerts": {
+    "trivy": {
+      "critical": {
+        "before": 3,
+        "after": 0
+      },
+      "high": {
+        "before": 12,
+        "after": 0
+      },
+      "medium": {
+        "before": 19,
+        "after": 3
+      },
+      "low": {
+        "before": 4,
+        "after": 0
+      }
+    },
+    "grype": {
+      "critical": {
+        "before": 3,
+        "after": 0
+      },
+      "high": {
+        "before": 13,
+        "after": 0
+      },
+      "medium": {
+        "before": 19,
+        "after": 3
+      },
+      "low": {
+        "before": 4,
+        "after": 0
+      }
+    }
+  },
+  "inventory": {
+    "nonempty_repositories": 5,
+    "empty_repositories": 4,
+    "package_entries": 545,
+    "grype_blocked_empty_sbom": 4
+  },
+  "coverage_limits": {
+    "semgrep_incomplete_repositories": 1,
+    "dependency_imports_partial_repositories": 3,
+    "native_partial_repositories": 1,
+    "gitleaks_unchanged_signals": 593,
+    "gitleaks_prior_proposed_false_positives": 593,
+    "gitleaks_qualified_closed": null,
+    "test_coverage_measured": false,
+    "performance_benchmarks_measured": false,
+    "fault_injection_measured": false
+  },
+  "test_evidence": {
+    "passed": 1450,
+    "failed": 0,
+    "skipped": 10,
+    "historical_blocked": 13,
+    "static_build_pages": 521,
+    "provenance": "operator-provided separate native test/build logs; not executed by campaign"
+  },
+  "repositories": [
+    {
+      "repository": "kOA-Audit",
+      "captured_files": 581,
+      "observations_before": 219,
+      "observations_after": 221,
+      "functional_tests": {
+        "passed": 242,
+        "failed": 0,
+        "skipped": 0,
+        "historical_blocked": 0
+      }
+    },
+    {
+      "repository": "kOA-Graph",
+      "captured_files": 276,
+      "observations_before": 17,
+      "observations_after": 17,
+      "functional_tests": {
+        "passed": 23,
+        "failed": 0,
+        "skipped": 0,
+        "historical_blocked": 0
+      }
+    },
+    {
+      "repository": "kOA-Digital-Ecosystem",
+      "captured_files": 469,
+      "observations_before": 84,
+      "observations_after": 84,
+      "functional_tests": {
+        "passed": 142,
+        "failed": 0,
+        "skipped": 0,
+        "historical_blocked": 0
+      }
+    },
+    {
+      "repository": "kOADiag",
+      "captured_files": 239,
+      "observations_before": 452,
+      "observations_after": 452,
+      "functional_tests": {
+        "passed": 291,
+        "failed": 0,
+        "skipped": 4,
+        "historical_blocked": 0
+      }
+    },
+    {
+      "repository": "kOA-Doc-Server",
+      "captured_files": 370,
+      "observations_before": 281,
+      "observations_after": 282,
+      "functional_tests": {
+        "passed": 199,
+        "failed": 0,
+        "skipped": 2,
+        "historical_blocked": 0
+      }
+    },
+    {
+      "repository": "HomePage-initkoa.org",
+      "captured_files": 802,
+      "observations_before": 103,
+      "observations_after": 43,
+      "static_build_pages": 372
+    },
+    {
+      "repository": "Koali-Scenario-Mosaic",
+      "captured_files": 2737,
+      "observations_before": 3403,
+      "observations_after": 3392,
+      "static_build_pages": 149
+    },
+    {
+      "repository": "Kristal-Manager",
+      "captured_files": 974,
+      "observations_before": 776,
+      "observations_after": 768,
+      "functional_tests": {
+        "passed": 522,
+        "failed": 0,
+        "skipped": 4,
+        "historical_blocked": 13
+      }
+    },
+    {
+      "repository": "kOA-Wormhole",
+      "captured_files": 153,
+      "observations_before": 17,
+      "observations_after": 17,
+      "functional_tests": {
+        "passed": 31,
+        "failed": 0,
+        "skipped": 0,
+        "historical_blocked": 0
+      }
+    }
+  ]
+}
