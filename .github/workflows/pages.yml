@@ -22,6 +22,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests
+      - run: python -m koa_graph.latest_audit docs
+      - run: python -m koa_graph.latest_audit docs --check
       - run: python -m koa_graph.validate docs
       - uses: actions/upload-pages-artifact@v3
         with:

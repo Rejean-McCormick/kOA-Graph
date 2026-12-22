@@ -1,0 +1,239 @@
+{
+  "format": "koa.audit.public-quality-aggregate.v1",
+  "date": "2026-12-22",
+  "authority": "OBSERVATIONS_ONLY_NOT_CERTIFICATION",
+  "scope": {
+    "repositories": 9,
+    "source": "supplementary captured-file review after corrections",
+    "capture_atomic": false
+  },
+  "totals": {
+    "captured_files": 6601,
+    "verified_files": 6601,
+    "python_functions": 13732,
+    "large_function_candidates": 857,
+    "local_import_cycle_groups": 8,
+    "normalized_python_clone_groups": 240,
+    "exact_source_duplicate_groups": 14,
+    "relative_document_link_candidates": 1472,
+    "format_checks": 1495,
+    "capture_copy_restore_pass": 9,
+    "declared_invariants": 0
+  },
+  "format_types": {
+    "JSON": 1484,
+    "TOML": 8,
+    "XML": 3
+  },
+  "format_checks_passed": 1495,
+  "cross_repository_exact_source_duplicate_groups": 22,
+  "scenarios": {
+    "FAIL": 4,
+    "PASS": 4,
+    "BLOCKED": 4
+  },
+  "axis_states": {
+    "EVIDENCE_AVAILABLE_REVIEW_REQUIRED": 70,
+    "PARTIAL_REVIEW_REQUIRED": 18,
+    "UNKNOWN": 9,
+    "UNKNOWN_NO_EXECUTED_SCENARIO": 20
+  },
+  "declared_cross_repository_contracts": 0,
+  "repositories": [
+    {
+      "repository": "kOA-Audit",
+      "captured_files": 581,
+      "verified_files": 581,
+      "python_functions": 737,
+      "large_function_candidates": 37,
+      "local_import_cycle_groups": 1,
+      "normalized_python_clone_groups": 10,
+      "exact_source_duplicate_groups": 0,
+      "relative_document_link_candidates": 6,
+      "format_checks": 47,
+      "capture_copy_restore_pass": 1,
+      "declared_invariants": 0,
+      "scenario_counts": {
+        "FAIL": 1
+      },
+      "python_coverage": {
+        "status": "FAIL",
+        "line_percent": 69.12,
+        "branch_percent": 55.73,
+        "tests_executed": 235
+      }
+    },
+    {
+      "repository": "kOA-Graph",
+      "captured_files": 276,
+      "verified_files": 276,
+      "python_functions": 64,
+      "large_function_candidates": 4,
+      "local_import_cycle_groups": 0,
+      "normalized_python_clone_groups": 0,
+      "exact_source_duplicate_groups": 0,
+      "relative_document_link_candidates": 0,
+      "format_checks": 22,
+      "capture_copy_restore_pass": 1,
+      "declared_invariants": 0,
+      "scenario_counts": {
+        "PASS": 1,
+        "FAIL": 3
+      },
+      "python_coverage": {
+        "status": "PASS",
+        "line_percent": 73.28,
+        "branch_percent": 62.94,
+        "tests_executed": 23
+      }
+    },
+    {
+      "repository": "kOA-Digital-Ecosystem",
+      "captured_files": 469,
+      "verified_files": 469,
+      "python_functions": 272,
+      "large_function_candidates": 10,
+      "local_import_cycle_groups": 0,
+      "normalized_python_clone_groups": 6,
+      "exact_source_duplicate_groups": 0,
+      "relative_document_link_candidates": 0,
+      "format_checks": 57,
+      "capture_copy_restore_pass": 1,
+      "declared_invariants": 0,
+      "scenario_counts": {
+        "PASS": 1
+      },
+      "python_coverage": {
+        "status": "PASS",
+        "line_percent": 57.15,
+        "branch_percent": 52.6,
+        "tests_executed": 142
+      }
+    },
+    {
+      "repository": "kOADiag",
+      "captured_files": 239,
+      "verified_files": 239,
+      "python_functions": 1246,
+      "large_function_candidates": 58,
+      "local_import_cycle_groups": 3,
+      "normalized_python_clone_groups": 11,
+      "exact_source_duplicate_groups": 0,
+      "relative_document_link_candidates": 1,
+      "format_checks": 32,
+      "capture_copy_restore_pass": 1,
+      "declared_invariants": 0,
+      "scenario_counts": {
+        "PASS": 1
+      },
+      "python_coverage": {
+        "status": "PASS",
+        "line_percent": 56.23,
+        "branch_percent": 41.42,
+        "tests_executed": 295
+      }
+    },
+    {
+      "repository": "kOA-Doc-Server",
+      "captured_files": 370,
+      "verified_files": 370,
+      "python_functions": 626,
+      "large_function_candidates": 23,
+      "local_import_cycle_groups": 1,
+      "normalized_python_clone_groups": 5,
+      "exact_source_duplicate_groups": 0,
+      "relative_document_link_candidates": 1000,
+      "format_checks": 12,
+      "capture_copy_restore_pass": 1,
+      "declared_invariants": 0,
+      "scenario_counts": {
+        "PASS": 1
+      },
+      "python_coverage": {
+        "status": "PASS",
+        "line_percent": 84.58,
+        "branch_percent": 73.82,
+        "tests_executed": 201
+      }
+    },
+    {
+      "repository": "HomePage-initkoa.org",
+      "captured_files": 802,
+      "verified_files": 802,
+      "python_functions": 92,
+      "large_function_candidates": 2,
+      "local_import_cycle_groups": 0,
+      "normalized_python_clone_groups": 0,
+      "exact_source_duplicate_groups": 1,
+      "relative_document_link_candidates": 0,
+      "format_checks": 36,
+      "capture_copy_restore_pass": 1,
+      "declared_invariants": 0,
+      "scenario_counts": {
+        "BLOCKED": 1
+      }
+    },
+    {
+      "repository": "Koali-Scenario-Mosaic",
+      "captured_files": 2737,
+      "verified_files": 2737,
+      "python_functions": 8654,
+      "large_function_candidates": 626,
+      "local_import_cycle_groups": 0,
+      "normalized_python_clone_groups": 169,
+      "exact_source_duplicate_groups": 12,
+      "relative_document_link_candidates": 122,
+      "format_checks": 803,
+      "capture_copy_restore_pass": 1,
+      "declared_invariants": 0,
+      "scenario_counts": {
+        "BLOCKED": 1
+      }
+    },
+    {
+      "repository": "Kristal-Manager",
+      "captured_files": 974,
+      "verified_files": 974,
+      "python_functions": 2020,
+      "large_function_candidates": 96,
+      "local_import_cycle_groups": 3,
+      "normalized_python_clone_groups": 39,
+      "exact_source_duplicate_groups": 1,
+      "relative_document_link_candidates": 343,
+      "format_checks": 374,
+      "capture_copy_restore_pass": 1,
+      "declared_invariants": 0,
+      "scenario_counts": {
+        "BLOCKED": 1
+      }
+    },
+    {
+      "repository": "kOA-Wormhole",
+      "captured_files": 153,
+      "verified_files": 153,
+      "python_functions": 21,
+      "large_function_candidates": 1,
+      "local_import_cycle_groups": 0,
+      "normalized_python_clone_groups": 0,
+      "exact_source_duplicate_groups": 0,
+      "relative_document_link_candidates": 0,
+      "format_checks": 112,
+      "capture_copy_restore_pass": 1,
+      "declared_invariants": 0,
+      "scenario_counts": {
+        "BLOCKED": 1
+      },
+      "python_coverage": {
+        "status": "BLOCKED"
+      }
+    }
+  ],
+  "limitations": [
+    "Capture restoration is not operational disaster recovery.",
+    "Static cycles, clone candidates and document links are not confirmed defects.",
+    "Coverage is a production-candidate path heuristic in the executed copy; not coverage of all technologies.",
+    "Scenario failures concern the captured copy; not proof of live-system failure. Raw logs require local qualification.",
+    "No workload, OS-level network outage, business-rule or global recovery result established.",
+    "No universal quality score or certification."
+  ]
+}
