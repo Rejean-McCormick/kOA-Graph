@@ -17,3 +17,7 @@ py -3 -m koa_graph.publication_snapshots --help
 ```
  
 The first migration intentionally preserves historical public snapshots byte-for-byte. Audit and Graph may temporarily have identical public documents until cutover; local Audit UI remains in Audit. No private reports or automatic publication in this repo. Do not interpret published aggregates as certifications.
+
+<!-- koa-public-audit-links:begin -->
+**Public audit / Audit public** — [Validations / Validation dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) · [Dernier audit / Latest audit](https://rejean-mccormick.github.io/kOA-Graph/audits/latest/)
+<!-- koa-public-audit-links:end -->
