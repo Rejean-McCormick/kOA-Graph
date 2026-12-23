@@ -1,6 +1,7 @@
 """Generate stable public links to the newest dated, reviewed aggregate."""
 import argparse, datetime, html, json, re
 from pathlib import Path
+from .consistency import check_totals
 
 DATE=re.compile(r'\d{4}-\d{2}-\d{2}\Z')
 FORMAT='koa.audit.public-aggregate.v1'
@@ -31,7 +32,9 @@ def select(docs):
             if not (supplemental/name).is_file() or (supplemental/name).is_symlink():raise ValueError('Supplemental aggregate incomplete')
         q=json.loads((supplemental/'summary.json').read_bytes())
         if q.get('date')!=newest.name or q.get('format')!='koa.audit.public-quality-aggregate.v1' or q.get('authority')!=AUTHORITY:raise ValueError('Supplemental result not a recognized public aggregate')
+        check_totals(meta, q)
         return newest.name,'quality/index.html'
+    check_totals(meta)
     return newest.name,'index.html'
 def page(date,href):
     return f'''<!doctype html>

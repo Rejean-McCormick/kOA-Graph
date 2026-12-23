@@ -1,6 +1,8 @@
 """Validate candidate structure, not privacy or complete link integrity."""
 import json,re,sys
 from pathlib import Path
+from .consistency import check_pages
+from .latest_audit import select
 def validate(docs):
     required=['index.html','data/graph-public.json','data/publication-current.json','publications/index.html']
     for rel in required:
@@ -13,6 +15,9 @@ def validate(docs):
     rid=current['release_id']
     if not re.fullmatch(r'[0-9]{8}T[0-9]{6}Z(?:-[0-9]+(?:-[0-9]+)?)?',rid):raise ValueError('Invalid release ID')
     if not (docs/'publications/releases'/rid/'manifest.json').is_file():raise ValueError('Missing current release manifest')
+    check_pages(docs, rid)
+    if (docs / 'audits').exists():
+        select(docs)
     print('Candidate structure OK. Manual privacy and public scope review still required.')
 if __name__=='__main__':
     try:validate(Path(sys.argv[1] if len(sys.argv)>1 else 'docs'))

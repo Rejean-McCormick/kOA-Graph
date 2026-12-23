@@ -65,3 +65,10 @@ test('English rendering and escaping of published labels',async()=>{
   assert.match(root.innerHTML,/Quality &amp; security/);
   assert.match(root.innerHTML,/Not assessed/);
 });
+test('Graph row distinguishes passed coverage from the three failed scenarios', async()=>{
+  const {root}=await harness();
+  const row=root.innerHTML.split('<tr>').find(x=>x.includes('<strong>kOA-Graph</strong>')).split('</tr>')[0];
+  assert.match(row,/Réussi</);
+  assert.match(row,/Échecs · 3/);
+  assert.match(row,/Réussites · 1/);
+});

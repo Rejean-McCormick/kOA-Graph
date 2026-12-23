@@ -109,13 +109,19 @@
   function repos(a,q) {
     const rows=new Map((q?.repositories||[]).map(r=>[r.repository,r]));
     return heading(bi('Tests et couverture par dépôt','Tests and coverage by repository'),bi('Tests natifs et compilations distincts des essais sur copies capturées. Les pages générées ne sont pas des tests.','Native tests and builds are separate from scenarios on captured copies. Generated pages are not tests.'))+
-    '<div class="au-table-wrap" role="region" tabindex="0" aria-label="'+bi('Résultats par dépôt','Repository results')+'"><table><thead><tr><th>'+bi('Dépôt','Repository')+'</th><th>'+bi('Fichiers','Files')+'</th><th>'+bi('Tests réussis / build','Passed tests / build')+'</th><th>'+bi('Lignes¹','Lines¹')+'</th><th>'+bi('Branches¹','Branches¹')+'</th><th>'+bi('Scénario de couverture¹','Coverage scenario¹')+'</th></tr></thead><tbody>'+
+    '<div class="au-table-wrap" role="region" tabindex="0" aria-label="'+bi('Résultats par dépôt','Repository results')+'"><table><thead><tr><th>'+bi('Dépôt','Repository')+'</th><th>'+bi('Fichiers','Files')+'</th><th>'+bi('Tests réussis / build','Passed tests / build')+'</th><th>'+bi('Lignes¹','Lines¹')+'</th><th>'+bi('Branches¹','Branches¹')+'</th><th>'+bi('Scénario de couverture¹','Coverage scenario¹')+'</th><th>'+bi('Tous les scénarios','All scenarios')+'</th></tr></thead><tbody>'+
     a.repositories.map(r=>{
       const f=r.functional_tests, c=rows.get(r.repository)?.python_coverage;
       const result=f?good(num(f.passed))+' <span class="au-foot">'+bi('réussis','passed')+'</span><div class="au-foot">'+(f.failed?num(f.failed)+' '+bi('échecs','failed')+' · ':'')+(f.skipped?num(f.skipped)+' '+bi('ignorés','skipped')+' · ':'')+(f.historical_blocked?num(f.historical_blocked)+' '+bi('hist. bloqués','hist. blocked'):'')+'</div>':evidence(r.static_build_pages)?good(num(r.static_build_pages))+' <span class="au-foot">'+bi('pages générées','pages built')+'</span>':'—';
+      const counts=rows.get(r.repository)?.scenario_counts;
+      const scenarios=counts && Object.keys(counts).length
+        ? [['PASS','good',bi('Réussites','Passed')],['FAIL','fail',bi('Échecs','Failed')],['BLOCKED','partial',bi('Blocages','Blocked')]]
+          .filter(([k])=>Number.isInteger(counts[k]) && counts[k]>0)
+          .map(([k,kind,label])=>pill(kind,label+' · '+num(counts[k]))).join(' ')
+        : '';
       const status=c?.status;
       const tag=status==='PASS'?pill('good',bi('Réussi','Passed')):status==='FAIL'?pill('fail',bi('Échec sur copie','Copy failed')):status==='BLOCKED'?pill('partial',bi('Bloqué','Blocked')):pill('unknown',bi('Non mesuré','Not measured'));
-      return '<tr><td><strong>'+esc(r.repository)+'</strong></td><td>'+n(r.captured_files)+'</td><td>'+result+'</td><td>'+coverage(c?.line_percent,status)+'</td><td>'+coverage(c?.branch_percent,status)+'</td><td>'+tag+'</td></tr>';
+      return '<tr><td><strong>'+esc(r.repository)+'</strong></td><td>'+n(r.captured_files)+'</td><td>'+result+'</td><td>'+coverage(c?.line_percent,status)+'</td><td>'+coverage(c?.branch_percent,status)+'</td><td>'+tag+'</td><td>'+(scenarios||pill('unknown',bi('Non mesuré','Not measured')))+'</td></tr>';
     }).join('')+'</tbody></table></div><p class="au-note" style="margin-top:9px">'+bi('¹ Couverture des candidats de production Python sur copies, pas de tout le système. Les échecs en copie ne démontrent pas une panne du système actif.','¹ Python production-candidate coverage on copies, not the entire system. Copy failures do not demonstrate failure of the live system.')+'</p>';
   }
   function axisDetails(a,q) {
