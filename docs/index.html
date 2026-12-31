@@ -12,6 +12,13 @@
 /* Sidebar cleanup — keep a single green logo in the header. */
 .rail > a.brand { display:none; }
 .rail { padding-top:18px; }
+/* Public GitHub Actions snapshot */
+.ci-summary{overflow-wrap:anywhere;margin:20px clamp(16px,3vw,54px) 0}
+.ci-summary summary{cursor:pointer;font-weight:650}
+.ci-summary li{margin:.35rem 0}
+.ci-summary code{white-space:nowrap}
+.ci-en,html[lang^="en"] .ci-fr{display:none}
+html[lang^="en"] .ci-en{display:inline}
 </style><link rel="stylesheet" href="assets/facet/graph-facet.css">
 <link rel="stylesheet" href="assets/audit-display.css?v=20261222-1">
 <script defer src="assets/facet/theme.js"></script>
@@ -31,6 +38,22 @@
       <div class="topactions"><nav class="koa-bridge-toplinks" aria-label="Cross-site navigation" data-no-translate><a href="connections.html" data-koa-connections-link><span class="fr">Connexions</span><span class="en">Connections</span></a><a href="https://initkoa.org/initiative" target="_blank" rel="noopener noreferrer"><span class="fr">The kOA Initiative ↗</span><span class="en">The kOA Initiative ↗</span></a></nav><a class="small-button" href="publications/index.html">Publications / Releases</a><a class="small-button" href="validations.html">Qualifications / Test results</a><span id="publication-stamp" style="font-size:11px;color:var(--koa-muted)"></span><div class="lang-switch" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true" title="Français">FR</button><button type="button" data-lang="en" aria-pressed="false" title="English">EN</button></div><span class="indicator"></span><span id="load-status">Chargement de l’inventaire</span><button class="small-button" id="refresh" type="button">↻ Actualiser</button></div>
     </header>
     <main>
+        <details id="github-actions" class="koa-public-docs-notice ci-summary" data-no-translate>
+          <summary><span class="ci-fr">GitHub Actions · 14 réussites sur 14 contrôles vérifiés dans 10 dépôts</span><span class="ci-en" lang="en">GitHub Actions · 14 of 14 checks passed across 10 repositories</span></summary>
+          <p><span class="ci-fr">Relevé du 31 décembre 2026 à 15:05 UTC sur la branche main.</span><span class="ci-en" lang="en">Snapshot taken on December 31, 2026 at 15:05 UTC on the main branch.</span> <span class="ci-fr">Chaque lien indique le commit testé. Les qualifications locales figurent séparément.</span><span class="ci-en" lang="en">Each link identifies the tested commit. Local qualifications are listed separately.</span></p>
+          <ul>
+          <li><strong>Daat</strong> — <a href="https://github.com/Rejean-McCormick/Daat/actions/runs/52983478281">Offline Python checks <code>b38a2f63</code></a></li>
+          <li><strong>Kin-City</strong> — <a href="https://github.com/Rejean-McCormick/Kin-City/actions/runs/52983293607">KC34 B09 contract lock <code>06518b61</code></a> · <a href="https://github.com/Rejean-McCormick/Kin-City/actions/runs/52983293636">Kin City — qualification du plan documentaire <code>06518b61</code></a> · <a href="https://github.com/Rejean-McCormick/Kin-City/actions/runs/52983293711">Kin City offline checks <code>06518b61</code></a></li>
+          <li><strong>Koali-Spaces</strong> — <a href="https://github.com/Rejean-McCormick/Koali-Spaces/actions/runs/52983450416">Koali Spaces CI <code>6f46c987</code></a></li>
+          <li><strong>Konfid</strong> — <a href="https://github.com/Rejean-McCormick/Konfid/actions/runs/52984195700">ci <code>c7de603f</code></a> · <a href="https://github.com/Rejean-McCormick/Konfid/actions/runs/52984195685">codeql <code>c7de603f</code></a></li>
+          <li><strong>Konstellation</strong> — <a href="https://github.com/Rejean-McCormick/Konstellation/actions/runs/52983489056">Konstellation CI <code>e75762d8</code></a></li>
+          <li><strong>Konstellation-Light</strong> — <a href="https://github.com/Rejean-McCormick/Konstellation-Light/actions/runs/52984722378">Konstellation Light - 127 Kristals candidat HTTPS NON publie <code>cc3b05c2</code></a> · <a href="https://github.com/Rejean-McCormick/Konstellation-Light/actions/runs/52984369547">Konstellation Light - 127 Kristals automated read-only audit <code>62276455</code></a></li>
+          <li><strong>Kor</strong> — <a href="https://github.com/Rejean-McCormick/Kor/actions/runs/52985439952">Kor checks <code>0163097b</code></a></li>
+          <li><strong>Kristal-Integration-Pack</strong> — <a href="https://github.com/Rejean-McCormick/Kristal-Integration-Pack/actions/runs/52983423855">Integration Pack checks (read-only) <code>22dd7b29</code></a></li>
+          <li><strong>Kristal-Manager</strong> — <a href="https://github.com/Rejean-McCormick/Kristal-Manager/actions/runs/52983410920">Safe recovery tests <code>477b713f</code></a></li>
+          <li><strong>LevelUpDiag-kOA-Linux</strong> — <a href="https://github.com/Rejean-McCormick/LevelUpDiag-kOA-Linux/actions/runs/52983155236">LevelUpDiag-Koali CI <code>8b404c00</code></a></li>
+          </ul>
+        </details>
       <section class="validation-first section" data-workspace="validations" id="validations" aria-label="Validations vérifiables par application">
         <div id="audit-display" data-no-translate aria-label="Audit public / Public audit"><p>Chargement du dernier audit publié…</p></div>
         <div class="heading" id="validation-dossiers"><div><div class="eyebrow">VALIDATIONS · PREUVES DATÉES</div><h1 class="validation-title">Fonctions, technologies <em>et preuves.</em></h1><p>Une fiche technique lisible : ce que le système permet de faire, comment il est construit, les tests définis et les validations réellement démontrées. Les contrôles vérifiés affichent simplement « ✓ Validé » et donnent accès à leur preuve.</p></div><div class="validation-live" id="validation-source">Connexion au registre local…</div></div>
