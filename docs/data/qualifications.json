@@ -8,59 +8,67 @@
     {
       "owner": "Daat",
       "selection": "local",
-      "run_id": "20261224T124808Z-320082f4",
-      "ended_at": "2026-12-24T12:48:09+00:00",
-      "version": "1.4.0",
-      "verdict": "FAIL",
+      "run_id": "20261231T131441Z-8b03994a",
+      "ended_at": "2026-12-31T13:16:55+00:00",
+      "version": "1.4.2",
+      "verdict": "WARN",
       "levels": [
         {
           "id": "N00",
-          "verdict": "FAIL",
-          "sha256": "ba1b14c0538355e7648dad93bb5a45beb43ebe5ab7cbbe2ed0aa78538b4b30d3"
+          "verdict": "PASS",
+          "sha256": "2f1738a64ed833f09aae38f319e67331eb03aa300da8c644743605b15678dfec"
         },
         {
           "id": "N01",
-          "verdict": "BLOCKED",
-          "sha256": "58b7739adbd6a8aa491f97a3c93e799a53ec4b916852b4234dc74584252a65d6"
+          "verdict": "PASS",
+          "sha256": "7bcd6a30e9e4db1ef911c578e21c19d71909062bb5dc10a40e328b758c077b37"
         },
         {
           "id": "D14",
-          "verdict": "BLOCKED",
-          "sha256": "95c7ac900109291fdc5fcfc2d89f71f1cd8dbbbd5b5866aa6f925bb2e23a3ee7"
+          "verdict": "WARN",
+          "sha256": "a181131a0f27a6781624870b7bf2ff7bbf62f8a9ee4a1e2fd788c2d759f8db0d"
         },
         {
           "id": "B20",
-          "verdict": "BLOCKED",
-          "sha256": "c4775584aa1c8580b24c1c3bc691f608a77e5a397bc47d3bdf8edfc649a2a18b"
+          "verdict": "WARN",
+          "sha256": "66b7b536d078357c2e92f2587a2336823386a9934a7f04192c5837c3a995918e"
         },
         {
           "id": "B21",
-          "verdict": "BLOCKED",
-          "sha256": "b827f4b751dcf6128d480058166ca72107758cc07bb773c8d436c0c3c3c678d1"
+          "verdict": "PASS",
+          "sha256": "1bf722975a84c523a3e38b962094aede7ceec754214fc08af8de087f122d1624"
         },
         {
           "id": "B22",
-          "verdict": "BLOCKED",
-          "sha256": "8d8ddbb80faf6bdbfa693dcb9d9516d4c75dff612b784736120c5ae4950503d6"
+          "verdict": "PASS",
+          "sha256": "704ad728ef63059556fd10276ce82c8eb352d2950f35b8b77c2abb91973a2093"
         },
         {
           "id": "B23",
-          "verdict": "BLOCKED",
-          "sha256": "742dad124cc2f60359da11d909008a9aca8a1d93866daf6af23ebcd67ecbac86"
+          "verdict": "PASS",
+          "sha256": "309c792b3da8c567e104affb53a996cd2662bed52f8a05898304c0fc19c5b50e"
         },
         {
           "id": "B24",
-          "verdict": "BLOCKED",
-          "sha256": "30d4a6c8d0b95dec7837aed06234a72b4b4dbb0dcc68001580c00876c587473b"
+          "verdict": "PASS",
+          "sha256": "3e9c1d9705f53ea870fd124acfeea615520c8701b0db6efe5b2709fb3e9bb522"
         },
         {
           "id": "B25",
-          "verdict": "BLOCKED",
-          "sha256": "d226deb6ebe9bbae0f4bc5132b6090f3d2dea09b9a5467a8784610d03762cdc6"
+          "verdict": "PASS",
+          "sha256": "0e0558f450e121e81a28f03bf44c3494601dc1c5879f918b964a0e053cc4b121"
         }
       ],
-      "metrics": {},
-      "summary_sha256": "c9e850add31d8c0d56c2bd97b209a3b38d592841ff0ef03b167cfc452849bd74"
+      "metrics": {
+        "profiles": 89,
+        "families": 36,
+        "official_documented_routes": 17,
+        "not_certified": 89,
+        "pytest_exit_code": 0,
+        "contracts_exit_code": 0,
+        "links_exit_code": 0
+      },
+      "summary_sha256": "aaeffd1199c2fed2d0423ed518611e4d43e2d19f14c39655bf6ca4e1bdc5b2dd"
     },
     {
       "owner": "diK",
@@ -255,53 +263,53 @@
     {
       "owner": "diK",
       "selection": "local",
-      "run_id": "20261224T001543Z-6e7813a0",
-      "ended_at": "2026-12-24T00:17:19+00:00",
+      "run_id": "20261231T131502Z-313a9836",
+      "ended_at": "2026-12-31T13:17:52+00:00",
       "version": "0.1.2",
       "verdict": "WARN",
       "levels": [
         {
           "id": "N00",
           "verdict": "PASS",
-          "sha256": "2d82b598e433feb733a52adf555c4ca60bf1f71c63676738ac97f7bd6f6bc092"
+          "sha256": "d88a0d3299f2738c20190205ca6ce91272370896d2012bf08722cb29f5539be3"
         },
         {
           "id": "N01",
           "verdict": "PASS",
-          "sha256": "1650ee32a48654e9abc108e09c89a5e5eab824474fcf10bec59689bfdcc309af"
+          "sha256": "75fbe94c32bb4736f3ef90995d8ef6aa32f78a2e239930fdb4196e51736dcc31"
         },
         {
           "id": "N02",
-          "verdict": "PASS",
-          "sha256": "cf5bd647fe66b00cff04d52f1f6e0dc0a0de07480579bf9f25e61bc593eee6f4"
+          "verdict": "WARN",
+          "sha256": "63d2877f39aa7e3eb9f4312343539f12263b680ca07b4fcc12d3a3ae836cc96e"
         },
         {
           "id": "N03",
           "verdict": "PASS",
-          "sha256": "9c229c72c61e5e36f04695766dd85566ad1442b4f1109549af91bcc09a61ddb4"
+          "sha256": "d6e3f42c3f11087d3f41d504aa46c5455e8c271f1dcaf6d15c3d687248a0e48f"
         },
         {
           "id": "D10",
           "verdict": "PASS",
-          "sha256": "bea796df46196626fd8673f799b07a3440c7406836b7cce7c1e33e6fd666c8c3"
+          "sha256": "72e28e4d3411a99bc623ac89c7cee41d55bb414b29033fb9af307af165ee74cc"
         },
         {
           "id": "D14",
           "verdict": "WARN",
-          "sha256": "dd7d356d9b43e9d771567215d00da1aa931bdf62c5f90e3722bba2c8ef72d779"
+          "sha256": "c41d2d4a76b23e3246a953d8568b3226ff2448a04b6713aff7b47230a33ea756"
         }
       ],
       "metrics": {
-        "passed": 527,
+        "passed": 531,
         "failures": 0,
         "errors": 0,
-        "skipped": 2,
+        "skipped": 1,
         "subtests_passed": 45,
         "subtests_failed": 0,
-        "tests": 529,
+        "tests": 532,
         "exit_code": 0
       },
-      "summary_sha256": "e8a229781dfd5522219e77c13828804e25cc1476fc85983cc686547be9f01269"
+      "summary_sha256": "407bfbcf5568a6dbb0400b4947400eaf1d1360a8afd03323417bacfe041e5db3"
     }
   ],
   "cross_repository": {
@@ -550,6 +558,21 @@
       "verification": "native_report_summary_consistency"
     },
     {
+      "owner": "GF_Wordbench",
+      "selection": "native-gf-real",
+      "ended_at": "2026-12-31T00:36:44.492582+00:00",
+      "verdict": "PASS",
+      "source_kind": "native",
+      "levels": [],
+      "metrics": {
+        "passed": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "summary_sha256": "ebdcc20ed4f7e0c5037ef3e39357037a212979d01071e270caf6035c8c4b92df"
+    },
+    {
       "owner": "SemantiK-Architect",
       "selection": "native-multilingual-e2e-pending",
       "run_id": "20261223T234539Z-6515aefd",
@@ -692,12 +715,14 @@
       "owner": "Konstellation",
       "selection": "native-konstellation-build",
       "run_id": "20261127T204457Z-50433563",
-      "ended_at": "2026-11-27T20:49:58.005980+00:00",
+      "ended_at": "2026-12-30T23:22:03.832876+00:00",
       "version": null,
-      "verdict": "BLOCKED",
+      "verdict": "PASS",
       "levels": [],
-      "metrics": {},
-      "summary_sha256": "ae1b8038694e9f82ffecc9d1e5d6e2164db5c2200d1fb0d236005f573dd05463",
+      "metrics": {
+        "exit_code": 0
+      },
+      "summary_sha256": "998ee899ecc2cae73c22a564de4df98b1d10dfe298fe64c52c38ca785c53f6ac",
       "source_kind": "native",
       "verification": "native_report_summary_consistency"
     },

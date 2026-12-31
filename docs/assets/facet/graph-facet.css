@@ -64,7 +64,6 @@ body .topbar {
 body .topactions {flex-wrap:wrap;gap:var(--koa-space2);color:var(--koa-muted);font-size:var(--koa-facet-meta);}
 body .brandline strong {font-size:1.0625rem;font-weight:650;}
 body .brandline small {font-size:.8125rem;color:var(--koa-muted);}
-body .brandline img,body .topbar-logo {background:var(--koa-brand-on-primary);border-radius:var(--koa-facet-control-radius);}
 body .indicator{background:var(--koa-status-success);}
 body :is(.small-button,.graph-home-shortcuts a,.focus-route-button,.focus-actions button,.focus-context-link,.map-view-button,.facet-theme-button) {
   border-radius:var(--koa-facet-control-radius);
@@ -150,13 +149,18 @@ body .koa-public-docs-notice a {color:var(--koa-focus);}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body *{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
 
-/* Logo - seamless Facet integration */
+/* Keep the green mark on a light Facet surface in both themes. */
 body .brandline img,
 body .topbar-logo {
-    background: transparent;
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
-    padding: 0;
+    background: #FAFAF8;
+    border-radius: var(--koa-radius-small);
+    box-sizing: content-box;
+    padding: 4px 6px;
     object-fit: contain;
+    forced-color-adjust: none;
+}
+body .topbar-logo {
+    width: 28px;
+    height: auto;
+    opacity: 1;
 }

@@ -26,4 +26,4 @@ footer{display:flex;flex-wrap:wrap;gap:1.5rem;border-top:1px solid var(--border)
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 /* Original user-provided horizontal logo (209:92) on dark Graph header */
-.bridge-brand img{display:block;height:38px;width:auto;max-width:90px;object-fit:contain;background:var(--koa-surface);padding:3px 5px;border-radius:6px;box-sizing:content-box;flex-shrink:0}
+.bridge-brand img{display:block;height:38px;width:auto;max-width:90px;object-fit:contain;background:#FAFAF8;padding:3px 5px;border-radius:var(--koa-radius-small);box-sizing:content-box;flex-shrink:0;forced-color-adjust:none}
