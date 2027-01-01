@@ -1,6 +1,6 @@
 # Working with kOA Graph
 
-Graph serves the public architecture, documentation snapshots and approved aggregate observations. C0 owns the architecture and portfolio. kOA-Audit and kOADiag own the private observations and diagnostic evidence they supply. Start with the [local review guide](README.md#local-review) and [current publication pointer](docs/data/publication-current.json).
+Graph serves the public architecture, documentation snapshots and approved aggregate observations. C0 owns the architecture and portfolio. kOA-Audit and kOA-Diag own the private observations and diagnostic evidence they supply. Start with the [local review guide](README.md#local-review) and [current publication pointer](docs/data/publication-current.json).
 
 From this checkout with Python 3.10 or later, check the existing projection locally:
 

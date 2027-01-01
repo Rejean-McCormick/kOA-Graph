@@ -1,5 +1,5 @@
 # kOA-Graph
-Public, read-only architecture and documentation projection for the kOA Digital Ecosystem. C0 owns the portfolio and contracts; kOA-Audit owns private observations; kOADiag owns its diagnostic evidence. Graph does not run workflows, certify products, or promote evidence.
+Public, read-only architecture and documentation projection for the kOA Digital Ecosystem. C0 owns the portfolio and contracts; kOA-Audit owns private observations; kOA-Diag owns its diagnostic evidence. Graph does not run workflows, certify products, or promote evidence.
 
 [Agent operating guide](AGENTS.md)
  
