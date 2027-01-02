@@ -1,0 +1,22 @@
+{
+  "format": "koa.audit.public-engineering-aggregate.v1",
+  "observed_date_utc": "2027-01-02",
+  "source": "LOCAL_OBSERVE",
+  "reposurveyor_version": "1.1.0",
+  "coverage": {
+    "selected": 78,
+    "measured": 74,
+    "unavailable": 4,
+    "failed": 0
+  },
+  "metrics": {
+    "gross_legacy_nonblank_source_lines": 2479964,
+    "candidate_code_nonblank_lines": 1904315,
+    "unique_candidate_nonblank_lines": 1447494,
+    "duplicate_candidate_nonblank_lines": 456821,
+    "within_project_duplicate_nonblank_lines": 402260,
+    "cross_project_duplicate_nonblank_lines": 54561,
+    "review_nonblank_text_lines": 81300,
+    "candidate_unmeasured_files": 0
+  }
+}
